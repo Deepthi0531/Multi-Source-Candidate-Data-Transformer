@@ -1,0 +1,12 @@
+[
+  {
+    "candidate_id": "ats_102",
+    "name": "Krishna Bhat",
+    "email_address": "krishna@example.com",
+    "phone_raw": "+91 98765-43210",
+    "organization": "TechCorp",
+    "role_title": "Software Engineer",
+    "country_name": "India",
+    "city_name": "Bengaluru"
+  }
+]

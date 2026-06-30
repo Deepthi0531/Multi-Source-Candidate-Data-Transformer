@@ -1,0 +1,16 @@
+{
+  "login": "krishnabhat",
+  "name": "Krishna B. Bhat",
+  "email": "krishna@example.com",
+  "phone": "Call after 5 PM",
+  "bio": "Backend developer passionate about Python, Go, and building data pipelines.",
+  "skills_extracted": ["python", "Python3", "Go", "sql"],
+  "history": [
+    {
+      "company": "TechCorp",
+      "role": "Backend Engineer",
+      "start": "May 2024",
+      "end": "Present"
+    }
+  ]
+}
